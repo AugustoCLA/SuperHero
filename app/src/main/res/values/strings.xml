@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Hero Matcher</string>
+    <string name="hero_quiz_title">Encontre seu Heroi</string>
+    <string name="hero_image_description">Icone de super heroi</string>
+    <string name="hero_quiz_description">Descubra qual super heroi combina mais com voce respondendo algumas perguntas rapidas.</string>
+    <string name="start_quiz">Comecar</string>
+    <string name="quiz_title">Questionario</string>
+    <string name="question_one">1. Qual e o seu estilo de heroi favorito?</string>
+    <string name="answer_radio_tech">Genio da tecnologia</string>
+    <string name="answer_radio_strength">Forca bruta</string>
+    <string name="answer_radio_agility">Agilidade e reflexos</string>
+    <string name="question_two">2. Escolha a cor que representa seu uniforme ideal:</string>
+    <string name="question_three">3. Voce prefere trabalhar em equipe?</string>
+    <string name="answer_checkbox_team">Sim, trabalho em equipe e essencial</string>
+    <string name="question_four">4. Missoes noturnas sao com voce?</string>
+    <string name="answer_switch_night">Pronto para salvar o mundo a noite</string>
+    <string name="question_five">5. Quao corajoso voce se considera? (arraste a barra)</string>
+    <string name="see_result">Ver meu heroi</string>
+    <string name="result_title">Seu Heroi</string>
+    <string name="share_result">Compartilhar resultado</string>
+    <string name="restart_quiz">Refazer quiz</string>
+    <string name="result_share_title">Descubra seu heroi!</string>
+    <string name="hero_result_format">Voce e mais parecido com o %1$s! %2$s</string>
+    <string name="error_select_option">Selecione uma opcao para continuar.</string>
+    <string name="share_chooser_title">Compartilhar com</string>
+    <string name="unknown_hero">Heroi misterioso</string>
+    <string name="unknown_description">Pronto para descobrir seus superpoderes escondidos.</string>
+</resources>
